@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Jayanca") (type "KiCad") (uri "${KIPRJMOD}/Jayanca.pretty") (options "") (descr "Huellas preliminares de la portadora A"))
+)

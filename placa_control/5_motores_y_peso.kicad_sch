@@ -1,0 +1,329 @@
+(kicad_sch (version 20251024) (generator "eeschema") (generator_version "10.0") (uuid "da26f197-8d67-56e4-b519-544353cbf5bb") (paper "A4") (title_block (title "Motores y balanza") (date "2026-12-19") (rev "A.0") (comment 1 "Placa no fabricada ni probada.") (comment 2 "Proyecto: Gustavo Espinoza Herrera")) (lib_symbols (symbol "Placa_control:J5" (pin_numbers ) (pin_names (offset 0.8) ) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "X" (at 0 0 0) (effects (font (size 1.27 1.27))))(property "Value" "J5" (at 0 0 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "J5_1_1" (rectangle (start 5.08 -38.1) (end 33.02 5.08) (stroke (width 0.25) (type default)) (fill (type background))) (pin passive line (at 0 0 0) (length 5.08)  (name "RC1" (effects (font (size 1.5 1.5)))) (number "1" (effects (font (size 1.4 1.4))))) (pin passive line (at 0 -10.16 0) (length 5.08)  (name "0V1" (effects (font (size 1.5 1.5)))) (number "2" (effects (font (size 1.4 1.4))))) (pin passive line (at 0 -22.86 0) (length 5.08)  (name "RC2" (effects (font (size 1.5 1.5)))) (number "3" (effects (font (size 1.4 1.4))))) (pin passive line (at 0 -33.02 0) (length 5.08)  (name "0V2" (effects (font (size 1.5 1.5)))) (number "4" (effects (font (size 1.4 1.4))))))) (symbol "Placa_control:J6" (pin_numbers ) (pin_names (offset 0.8) ) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "X" (at 0 0 0) (effects (font (size 1.27 1.27))))(property "Value" "J6" (at 0 0 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "J6_1_1" (rectangle (start 5.08 -38.1) (end 33.02 5.08) (stroke (width 0.25) (type default)) (fill (type background))) (pin passive line (at 0 0 0) (length 5.08)  (name "RC1" (effects (font (size 1.5 1.5)))) (number "1" (effects (font (size 1.4 1.4))))) (pin passive line (at 0 -10.16 0) (length 5.08)  (name "0V1" (effects (font (size 1.5 1.5)))) (number "2" (effects (font (size 1.4 1.4))))) (pin passive line (at 0 -22.86 0) (length 5.08)  (name "RC2" (effects (font (size 1.5 1.5)))) (number "3" (effects (font (size 1.4 1.4))))) (pin passive line (at 0 -33.02 0) (length 5.08)  (name "0V2" (effects (font (size 1.5 1.5)))) (number "4" (effects (font (size 1.4 1.4))))))) (symbol "Placa_control:J7" (pin_numbers ) (pin_names (offset 0.8) ) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "X" (at 0 0 0) (effects (font (size 1.27 1.27))))(property "Value" "J7" (at 0 0 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "J7_1_1" (rectangle (start 5.08 -27.94) (end 33.02 5.08) (stroke (width 0.25) (type default)) (fill (type background))) (pin passive line (at 0 0 0) (length 5.08)  (name "VCC" (effects (font (size 1.5 1.5)))) (number "1" (effects (font (size 1.4 1.4))))) (pin passive line (at 0 -7.62 0) (length 5.08)  (name "0V" (effects (font (size 1.5 1.5)))) (number "2" (effects (font (size 1.4 1.4))))) (pin passive line (at 0 -15.24 0) (length 5.08)  (name "DOUT" (effects (font (size 1.5 1.5)))) (number "3" (effects (font (size 1.4 1.4))))) (pin passive line (at 0 -22.86 0) (length 5.08)  (name "SCK" (effects (font (size 1.5 1.5)))) (number "4" (effects (font (size 1.4 1.4))))))) (symbol "Placa_control:R" (pin_numbers (hide yes)) (pin_names (offset 0.8) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "X" (at 0 0 0) (effects (font (size 1.27 1.27))))(property "Value" "R" (at 0 0 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "R_1_1" (rectangle (start -2.794 -1.016) (end 2.794 1.016) (stroke (width 0.25) (type default)) (fill (type none))) (pin passive line (at -5.08 0 0) (length 2.286)  (name "~" (effects (font (size 1.5 1.5)))) (number "1" (effects (font (size 1.4 1.4))))) (pin passive line (at 5.08 0 180) (length 2.286)  (name "~" (effects (font (size 1.5 1.5)))) (number "2" (effects (font (size 1.4 1.4))))))) (symbol "Placa_control:RN4" (pin_numbers ) (pin_names (offset 0.8) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "X" (at 0 0 0) (effects (font (size 1.27 1.27))))(property "Value" "RN4" (at 0 0 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "RN4_0_1" (rectangle (start -0.889 -1.524) (end 0.889 1.524) (stroke (width 0.25) (type default)) (fill (type none))) (pin passive line (at 0 3.81 270) (length 2.286)  (name "COM" (effects (font (size 1.5 1.5)))) (number "1" (effects (font (size 1.4 1.4))))))(symbol "RN4_1_1"  (pin passive line (at 0 -3.81 90) (length 2.286)  (name "R1" (effects (font (size 1.5 1.5)))) (number "2" (effects (font (size 1.4 1.4))))))(symbol "RN4_2_1"  (pin passive line (at 0 -3.81 90) (length 2.286)  (name "R2" (effects (font (size 1.5 1.5)))) (number "3" (effects (font (size 1.4 1.4))))))(symbol "RN4_3_1"  (pin passive line (at 0 -3.81 90) (length 2.286)  (name "R3" (effects (font (size 1.5 1.5)))) (number "4" (effects (font (size 1.4 1.4))))))(symbol "RN4_4_1"  (pin passive line (at 0 -3.81 90) (length 2.286)  (name "R4" (effects (font (size 1.5 1.5)))) (number "5" (effects (font (size 1.4 1.4))))))) (symbol "power:+3V3"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "+3V3_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+3V3_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) (symbol "power:GND"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(rectangle (start 15.24 140.97) (end 175.26 195.58) (stroke (width 0.2) (type dash) (color 150 150 150 1)) (fill (type none)) (uuid "e081532b-627f-59d5-ada5-4e70791d4713"))
+(text "Órdenes para los motores: un pulso indica la velocidad y el sentido de cada rueda." (exclude_from_sim no) (at 17.78 21.082 0) (effects (font (size 2 2) ) (justify left bottom)) (uuid "ef9f0a38-61e9-523f-9375-db3de1007af5"))
+(text "1. Del microcontrolador" (exclude_from_sim no) (at 20.32 30.48 0) (effects (font (size 1.6 1.6) (bold yes)) (justify left bottom)) (uuid "55e7c8ee-c425-5e49-aa89-e16e0a4355da"))
+(text "2. Limita" (exclude_from_sim no) (at 83.82 30.48 0) (effects (font (size 1.6 1.6) (bold yes)) (justify left bottom)) (uuid "02e8a0de-02e6-5349-a8ef-61927c62137f"))
+(text "3. Apagado si no hay orden" (exclude_from_sim no) (at 119.38 30.48 0) (effects (font (size 1.6 1.6) (bold yes)) (justify left bottom)) (uuid "dff4739f-b36a-5591-81df-ebce92dfc26a"))
+(text "4. Conector al control del motor" (exclude_from_sim no) (at 182.88 30.48 0) (effects (font (size 1.6 1.6) (bold yes)) (justify left bottom)) (uuid "a1ab6935-c36e-5ff0-bff7-c468963e027d"))
+(symbol (lib_id "Placa_control:J5") (at 177.8 45.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1588df79-e9b7-50bc-a946-8c9b4632eb2b") (property "Reference" "J5" (at 177.8 45.72 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "Izq" (at 177.8 45.72 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Footprint" "Connector_JST:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical" (at 177.8 45.72 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 177.8 45.72 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "d40550c5-ed61-5d47-87d0-386b8644c133")) (pin "2" (uuid "fbb90c93-d048-5620-9585-85b7a8b78b06")) (pin "3" (uuid "59fd9ac0-e587-5a4d-a4cd-be480209cd23")) (pin "4" (uuid "0b280311-bdd8-5af0-b200-5e4abf0d99dc")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "J5") (unit 1)))))
+(text "J5: motores de la izquierda" (exclude_from_sim no) (at 182.88 39.624 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "2f28a8c7-070a-5088-aab9-68e6d6e40dd8"))
+(global_label "CMD_DI" (shape input) (at 55.88 45.72 180) (effects (font (size 1.8 1.8)) (justify right)) (uuid "4fe364b1-971e-50d0-bd05-70f43b986fad"))
+(symbol (lib_id "Placa_control:R") (at 91.44 45.72 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a4b44812-0dcf-56a6-b71b-bd6a94655efb") (property "Reference" "R9" (at 91.44 42.672 0)  (effects (font (size 1.8 1.8)))) (property "Value" "220R" (at 91.44 49.022 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 91.44 45.72 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 91.44 45.72 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "554cc27f-c852-5ba4-ad4f-a66553cad77d")) (pin "2" (uuid "6588f98d-dcab-5024-b735-acced589f67e")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "R9") (unit 1)))))
+(label "RC_DI" (at 139.7 45.72 0) (effects (font (size 1.5 1.5)) (justify left bottom)) (uuid "b87e3446-f795-58cb-b4d6-351da2eef82f"))
+(symbol (lib_id "Placa_control:RN4") (at 132.08 49.53 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8e249007-dfa1-59f5-bda9-7c8847c39557") (property "Reference" "RN2" (at 134.62 48.26 0)  (effects (font (size 1.8 1.8)) (justify right))) (property "Value" "4 × 10k" (at 134.62 51.054 0)  (effects (font (size 1.8 1.8)) (justify right))) (property "Footprint" "Resistor_THT:R_Array_SIP5" (at 132.08 49.53 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 132.08 49.53 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "aa62beca-6685-5544-89b0-c8d45bb5791e")) (pin "2" (uuid "a0d07369-63b0-5f88-9d02-5d47f39a58ca")) (pin "3" (uuid "3180b0b4-6f32-5718-9753-1c48cd9cf0c0")) (pin "4" (uuid "376d4f96-f938-5a2c-b313-895f2faaf341")) (pin "5" (uuid "f61b6de5-4e51-51db-b01a-3fe5f0c7cc35")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "RN2") (unit 1)))))
+(symbol (lib_id "power:GND") (at 132.08 53.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3203a707-7932-58f5-bc74-05b0b315a414") (property "Reference" "#PWR034" (at 132.08 53.34 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "GND" (at 132.08 58.166 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 132.08 53.34 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 132.08 53.34 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "046bf9b4-06bb-53a3-b019-c3a06c4f7e05")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR034") (unit 1)))))
+(symbol (lib_id "power:GND") (at 167.64 55.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b9a00b6e-77bf-5e1b-874a-70e1f36acc5a") (property "Reference" "#PWR035" (at 167.64 55.88 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "GND" (at 167.64 60.706 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 167.64 55.88 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 167.64 55.88 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "789b0152-f641-5e3c-aa84-d8e9f4a1f93d")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR035") (unit 1)))))
+(text "Rueda delantera izquierda" (exclude_from_sim no) (at 220.98 47.244 0) (effects (font (size 1.7 1.7) ) (justify left bottom)) (uuid "509f692a-3cef-5abd-b24a-8886ec48646e"))
+(global_label "CMD_TI" (shape input) (at 55.88 68.58 180) (effects (font (size 1.8 1.8)) (justify right)) (uuid "df54fdaa-2bfd-5cda-abe0-fa80d5f75c44"))
+(symbol (lib_id "Placa_control:R") (at 91.44 68.58 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a83b9f08-842c-5641-8901-1d5dcb40f4fe") (property "Reference" "R10" (at 91.44 65.532 0)  (effects (font (size 1.8 1.8)))) (property "Value" "220R" (at 91.44 71.882 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 91.44 68.58 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 91.44 68.58 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "56b722d2-22d7-5739-8f07-6abba8f80338")) (pin "2" (uuid "baf15151-0808-5b4d-8321-c4763b439a87")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "R10") (unit 1)))))
+(label "RC_TI" (at 139.7 68.58 0) (effects (font (size 1.5 1.5)) (justify left bottom)) (uuid "a651aa7d-5e94-5468-8987-6bed65df83a2"))
+(symbol (lib_id "Placa_control:RN4") (at 132.08 72.39 180) (unit 2) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "149516d0-f5f2-52ed-b5f1-1c93c8d192d8") (property "Reference" "RN2" (at 134.62 71.12 0)  (effects (font (size 1.8 1.8)) (justify right))) (property "Value" "4 × 10k" (at 134.62 73.914 0)  (effects (font (size 1.8 1.8)) (justify right))) (property "Footprint" "Resistor_THT:R_Array_SIP5" (at 132.08 72.39 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 132.08 72.39 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "90a320d3-2eac-57dd-b012-0e2fa7cce14a")) (pin "2" (uuid "59e50c5c-e9d0-58fd-b77a-3f0083fe1cb4")) (pin "3" (uuid "286de5cc-0b71-5469-9ccd-0105fe0807fb")) (pin "4" (uuid "0715d94a-6147-5acd-912e-7f0b42949c4c")) (pin "5" (uuid "19d2f48b-0306-530b-afc8-71134ded6401")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "RN2") (unit 2)))))
+(symbol (lib_id "power:GND") (at 132.08 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "09ab89f4-d698-5085-b244-6935b482169a") (property "Reference" "#PWR036" (at 132.08 76.2 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "GND" (at 132.08 81.026 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 132.08 76.2 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 132.08 76.2 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "6f0eea88-bded-5caf-b609-1a006ff2a52e")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR036") (unit 1)))))
+(symbol (lib_id "power:GND") (at 167.64 78.74 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "79c7277a-db07-5922-b1f7-46d410d34689") (property "Reference" "#PWR037" (at 167.64 78.74 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "GND" (at 167.64 83.566 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 167.64 78.74 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 167.64 78.74 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "f2b4879a-07b8-55ba-8a13-d5a146fa2574")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR037") (unit 1)))))
+(text "Rueda trasera izquierda" (exclude_from_sim no) (at 220.98 70.104 0) (effects (font (size 1.7 1.7) ) (justify left bottom)) (uuid "a3601ca7-e31b-5197-a00d-bdb4093c9c7d"))
+(symbol (lib_id "Placa_control:J6") (at 177.8 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0620cdcf-7bec-5053-b8f2-701467590341") (property "Reference" "J6" (at 177.8 99.06 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "Der" (at 177.8 99.06 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Footprint" "Connector_JST:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical" (at 177.8 99.06 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 177.8 99.06 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "70d153ef-22e4-5611-9262-c5808501b499")) (pin "2" (uuid "0de0765b-9e04-5444-9d42-8934faea2a2f")) (pin "3" (uuid "5ca7b291-1bc5-5b99-a3aa-e244f8fae438")) (pin "4" (uuid "d499ecba-0363-5695-981e-9b3d393b6773")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "J6") (unit 1)))))
+(text "J6: motores de la derecha" (exclude_from_sim no) (at 182.88 92.964 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "38781ae9-2354-589b-891c-538b7876db8a"))
+(global_label "CMD_DD" (shape input) (at 55.88 99.06 180) (effects (font (size 1.8 1.8)) (justify right)) (uuid "a61706ba-60c0-5712-9be0-4d0c2823966f"))
+(symbol (lib_id "Placa_control:R") (at 91.44 99.06 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1e08c118-3f1f-585d-9815-12a602ad7a0a") (property "Reference" "R11" (at 91.44 96.012 0)  (effects (font (size 1.8 1.8)))) (property "Value" "220R" (at 91.44 102.362 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 91.44 99.06 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 91.44 99.06 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "e11dd0fd-87b1-5703-a608-a691e99db2cd")) (pin "2" (uuid "779e4549-6d01-5051-9836-4f3964608fb1")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "R11") (unit 1)))))
+(label "RC_DD" (at 139.7 99.06 0) (effects (font (size 1.5 1.5)) (justify left bottom)) (uuid "be708be9-6917-5cbf-b1c7-562611735605"))
+(symbol (lib_id "Placa_control:RN4") (at 132.08 102.87 180) (unit 3) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "929d8288-8d04-5625-b013-647d9c31c762") (property "Reference" "RN2" (at 134.62 101.6 0)  (effects (font (size 1.8 1.8)) (justify right))) (property "Value" "4 × 10k" (at 134.62 104.394 0)  (effects (font (size 1.8 1.8)) (justify right))) (property "Footprint" "Resistor_THT:R_Array_SIP5" (at 132.08 102.87 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 132.08 102.87 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "731ee0b7-d18e-5f6b-9322-d5787076e3ab")) (pin "2" (uuid "eccb09ef-101b-5a93-89fc-9dab7c32b41a")) (pin "3" (uuid "fcb9da1c-ea1f-5a61-87e4-6ca4b4b6b3fd")) (pin "4" (uuid "d34b9fde-4c92-51fd-885f-5dd9fc16e87c")) (pin "5" (uuid "b47f9526-7ede-573e-b588-ab2732de214f")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "RN2") (unit 3)))))
+(symbol (lib_id "power:GND") (at 132.08 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dd960cfe-3194-57c2-9b07-adf366136a27") (property "Reference" "#PWR038" (at 132.08 106.68 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "GND" (at 132.08 111.506 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 132.08 106.68 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 132.08 106.68 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "47c9643e-2a81-505a-9622-c1b004c5347d")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR038") (unit 1)))))
+(symbol (lib_id "power:GND") (at 167.64 109.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c88427f8-ea7d-55fd-9a0b-aa845089d0d8") (property "Reference" "#PWR039" (at 167.64 109.22 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "GND" (at 167.64 114.046 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 167.64 109.22 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 167.64 109.22 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "21e2f985-c746-5767-a42a-c8702b405f96")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR039") (unit 1)))))
+(text "Rueda delantera derecha" (exclude_from_sim no) (at 220.98 100.584 0) (effects (font (size 1.7 1.7) ) (justify left bottom)) (uuid "afac2e0b-e232-5e04-8000-df055748c2e2"))
+(global_label "CMD_TD" (shape input) (at 55.88 121.92 180) (effects (font (size 1.8 1.8)) (justify right)) (uuid "ec591d30-814e-558d-a7e6-2c2ffe60be5d"))
+(symbol (lib_id "Placa_control:R") (at 91.44 121.92 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "764135b2-708f-5728-9259-ea6815fa9dcf") (property "Reference" "R12" (at 91.44 118.872 0)  (effects (font (size 1.8 1.8)))) (property "Value" "220R" (at 91.44 125.222 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 91.44 121.92 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 91.44 121.92 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "bd4a7c83-a1f8-5400-889d-dc3dd941f584")) (pin "2" (uuid "dd8cbc86-d09f-565b-8771-722b6bfbe4a8")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "R12") (unit 1)))))
+(label "RC_TD" (at 139.7 121.92 0) (effects (font (size 1.5 1.5)) (justify left bottom)) (uuid "0b17dccb-dac3-5d9a-8504-36653d84b5a4"))
+(symbol (lib_id "Placa_control:RN4") (at 132.08 125.73 180) (unit 4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "60c7cf2d-892d-5fe2-b086-2126feeaf8f3") (property "Reference" "RN2" (at 134.62 124.46 0)  (effects (font (size 1.8 1.8)) (justify right))) (property "Value" "4 × 10k" (at 134.62 127.254 0)  (effects (font (size 1.8 1.8)) (justify right))) (property "Footprint" "Resistor_THT:R_Array_SIP5" (at 132.08 125.73 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 132.08 125.73 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "c472945a-67ca-5068-bc66-d13b9f1f2c70")) (pin "2" (uuid "96262601-9f9d-5765-ba90-1bf39a943a1b")) (pin "3" (uuid "683af743-9b2d-5153-9f80-d69885e219fe")) (pin "4" (uuid "a11f9247-7487-5a1e-b1e1-82769a4169ef")) (pin "5" (uuid "bacf6c06-a077-5107-aff9-a16e2a297df1")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "RN2") (unit 4)))))
+(symbol (lib_id "power:GND") (at 132.08 129.54 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bf5ba211-d224-53ad-b6ea-110866e34642") (property "Reference" "#PWR040" (at 132.08 129.54 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "GND" (at 132.08 134.366 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 132.08 129.54 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 132.08 129.54 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "5e21b0db-460b-5771-9aa7-d4d15c866bc6")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR040") (unit 1)))))
+(symbol (lib_id "power:GND") (at 167.64 132.08 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b5f86977-e6cb-5ef6-a7ac-4214f1de807b") (property "Reference" "#PWR041" (at 167.64 132.08 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "GND" (at 167.64 136.906 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 167.64 132.08 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 167.64 132.08 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "b162612a-ade0-5afc-961f-2749b049da45")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR041") (unit 1)))))
+(text "Rueda trasera derecha" (exclude_from_sim no) (at 220.98 123.444 0) (effects (font (size 1.7 1.7) ) (justify left bottom)) (uuid "8b7fb319-5c98-58f8-a5f5-0e8e748a0d74"))
+(text "Balanza (módulo HX711)" (exclude_from_sim no) (at 17.78 147.32 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "c768e23a-9062-598d-a097-1fcee19e1982"))
+(symbol (lib_id "Placa_control:J7") (at 116.84 154.94 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "85fd824b-0d37-5d06-98b5-4e4bff38c15f") (property "Reference" "J7" (at 116.84 154.94 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "HX711" (at 116.84 154.94 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Footprint" "Connector_JST:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical" (at 116.84 154.94 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 116.84 154.94 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "4fd37e5c-b444-5b48-8c60-767a6400282c")) (pin "2" (uuid "4643cf65-9f41-5d24-a37a-fadbfad62b58")) (pin "3" (uuid "11b37ec7-7511-524b-a766-f09adf5fd8cc")) (pin "4" (uuid "fece238a-0fdc-5aa9-af7a-db5aa973230e")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "J7") (unit 1)))))
+(text "J7" (exclude_from_sim no) (at 121.92 149.098 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "b5fd18dd-d1c6-5cc9-ad6f-3117801aae93"))
+(symbol (lib_id "power:+3V3") (at 106.68 154.94 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3fe1014b-daf7-576d-ad56-4c5e471e8fd7") (property "Reference" "#PWR042" (at 106.68 154.94 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "V3V3" (at 106.68 150.622 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 106.68 154.94 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 106.68 154.94 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "1cfa5d3c-1446-5284-9e88-2f012e00e075")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR042") (unit 1)))))
+(symbol (lib_id "power:GND") (at 96.52 162.56 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a92d4366-9380-54fd-9969-bd7357b743f4") (property "Reference" "#PWR043" (at 96.52 162.56 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "GND" (at 96.52 167.386 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 96.52 162.56 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 96.52 162.56 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "00e064c6-7445-551d-ac04-9b5862f305ba")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR043") (unit 1)))))
+(global_label "HX_DOUT" (shape output) (at 55.88 170.18 180) (effects (font (size 1.8 1.8)) (justify right)) (uuid "1c2be284-f265-5e76-a0e5-56cc66961812"))
+(global_label "HX_SCK" (shape input) (at 55.88 177.8 180) (effects (font (size 1.8 1.8)) (justify right)) (uuid "d62f9f9d-ff03-563e-9569-6ebee613ef69"))
+(symbol (lib_id "Placa_control:R") (at 71.12 182.88 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8ae58239-8ee4-5c84-a4e1-11519ea83aa0") (property "Reference" "R17" (at 77.216 181.356 90)  (effects (font (size 1.8 1.8)))) (property "Value" "10k" (at 77.216 184.658 90)  (effects (font (size 1.8 1.8)))) (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 71.12 182.88 90) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 71.12 182.88 90) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "7cda4133-b0f6-5593-9ff1-c94c30230908")) (pin "2" (uuid "7469877a-777c-5e54-a40a-7c83c4108caa")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "R17") (unit 1)))))
+(symbol (lib_id "power:GND") (at 71.12 187.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9a5af25d-f188-5d53-8232-6be1e50c6e03") (property "Reference" "#PWR044" (at 71.12 187.96 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Value" "GND" (at 71.12 192.786 0)  (effects (font (size 1.8 1.8)))) (property "Footprint" "" (at 71.12 187.96 0) (hide yes) (effects (font (size 1.8 1.8)))) (property "Datasheet" "" (at 71.12 187.96 0) (hide yes) (effects (font (size 1.8 1.8)))) (pin "1" (uuid "c8b15818-0a24-5f6f-9fdf-3acd43b8328a")) (instances (project "placa_control" (path "/124fffa7-894d-557e-8a83-431f0339de20/b6e45f76-9675-54b0-a02c-b1f9364424dd" (reference "#PWR044") (unit 1)))))
+(text "DOUT: dato del peso" (exclude_from_sim no) (at 91.44 186.182 0) (effects (font (size 1.5 1.5) ) (justify left bottom)) (uuid "b2273f2c-9a05-5749-bf40-6c1a50cbb093"))
+(text "SCK: reloj de lectura" (exclude_from_sim no) (at 91.44 191.77 0) (effects (font (size 1.5 1.5) ) (justify left bottom)) (uuid "d351eec7-9231-5565-a438-3505aab8da28"))
+(junction (at 132.08 45.72) (diameter 0) (color 0 0 0 0) (uuid "a00f54f4-9b02-505b-b5a7-9cc812646388"))
+(junction (at 132.08 68.58) (diameter 0) (color 0 0 0 0) (uuid "c89bc3c5-5c8a-5fe8-831b-3ee0b184059f"))
+(junction (at 132.08 99.06) (diameter 0) (color 0 0 0 0) (uuid "f3894097-9cb0-5b7b-8bc0-e73f614f6f15"))
+(junction (at 132.08 121.92) (diameter 0) (color 0 0 0 0) (uuid "79d8af79-8822-5a96-8025-e85726d51536"))
+(junction (at 71.12 177.8) (diameter 0) (color 0 0 0 0) (uuid "a391bba4-955f-59d5-8dd3-a858a6f41ef5"))
+(wire (pts (xy 55.88 45.72) (xy 86.36 45.72)) (stroke (width 0) (type default)) (uuid "8183b8f5-6c55-579f-9f0e-02861fbe6320"))
+(wire (pts (xy 96.52 45.72) (xy 132.08 45.72)) (stroke (width 0) (type default)) (uuid "3cc6ac78-8960-5237-9037-e07d3e2119c6"))
+(wire (pts (xy 132.08 45.72) (xy 177.8 45.72)) (stroke (width 0) (type default)) (uuid "4998ee66-b3ff-5f28-aa09-2c25b24d67c7"))
+(wire (pts (xy 177.8 55.88) (xy 167.64 55.88)) (stroke (width 0) (type default)) (uuid "70378560-15c0-5f9c-bd63-28834809fcaf"))
+(wire (pts (xy 55.88 68.58) (xy 86.36 68.58)) (stroke (width 0) (type default)) (uuid "cdcb961b-6faa-50a1-8e12-9cad87e6f01c"))
+(wire (pts (xy 96.52 68.58) (xy 132.08 68.58)) (stroke (width 0) (type default)) (uuid "83963f76-12ad-531b-a89e-e0acf02e843a"))
+(wire (pts (xy 132.08 68.58) (xy 177.8 68.58)) (stroke (width 0) (type default)) (uuid "a9c59dca-854d-5faf-a595-c082393e89cc"))
+(wire (pts (xy 177.8 78.74) (xy 167.64 78.74)) (stroke (width 0) (type default)) (uuid "ba459bd4-0fc7-5372-967e-ae59cffd2a6a"))
+(wire (pts (xy 55.88 99.06) (xy 86.36 99.06)) (stroke (width 0) (type default)) (uuid "12286cfb-8bfc-5927-8199-b6e7acdbb32d"))
+(wire (pts (xy 96.52 99.06) (xy 132.08 99.06)) (stroke (width 0) (type default)) (uuid "0c16855b-6c43-55b7-9162-69e7b6268293"))
+(wire (pts (xy 132.08 99.06) (xy 177.8 99.06)) (stroke (width 0) (type default)) (uuid "5a1f3f0a-8cd7-5b28-a80d-3bf5e2ea688d"))
+(wire (pts (xy 177.8 109.22) (xy 167.64 109.22)) (stroke (width 0) (type default)) (uuid "8c7c4898-4147-5272-9d36-690c06b9797a"))
+(wire (pts (xy 55.88 121.92) (xy 86.36 121.92)) (stroke (width 0) (type default)) (uuid "b9de7926-762b-516b-aa3d-79802d15378c"))
+(wire (pts (xy 96.52 121.92) (xy 132.08 121.92)) (stroke (width 0) (type default)) (uuid "3aceeafd-7cbc-5efb-ba3a-66664cbef138"))
+(wire (pts (xy 132.08 121.92) (xy 177.8 121.92)) (stroke (width 0) (type default)) (uuid "44bd50cd-bb55-5cb5-985b-f80ec0c3dc88"))
+(wire (pts (xy 177.8 132.08) (xy 167.64 132.08)) (stroke (width 0) (type default)) (uuid "5d57abe1-1eaf-5297-ade0-fb1f1eb9f71e"))
+(wire (pts (xy 116.84 154.94) (xy 106.68 154.94)) (stroke (width 0) (type default)) (uuid "957694fd-58d9-58e4-818c-0bb725bf9a41"))
+(wire (pts (xy 116.84 162.56) (xy 96.52 162.56)) (stroke (width 0) (type default)) (uuid "5a438c0c-95b2-558f-b0cb-2b11b5c026bd"))
+(wire (pts (xy 55.88 170.18) (xy 116.84 170.18)) (stroke (width 0) (type default)) (uuid "4939b946-1f68-591c-bdee-6f99bace6b2a"))
+(wire (pts (xy 55.88 177.8) (xy 71.12 177.8)) (stroke (width 0) (type default)) (uuid "458f0d7a-70cf-5199-ab28-72a52036d300"))
+(wire (pts (xy 71.12 177.8) (xy 116.84 177.8)) (stroke (width 0) (type default)) (uuid "33fae713-4b42-56da-841c-96722c583610"))
+)

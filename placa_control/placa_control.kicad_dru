@@ -1,0 +1,50 @@
+(version 1)
+# Reglas de la portadora A de Jayanca. Base: IPC-2221B (tabla 6-1, separaciones; apartado 6.2, anchos de pista),
+# IPC-6012 clase 2 para anillos y capacidad habitual de fabricantes de 2 capas, 1 oz (35 um).
+# Tensión máxima en la placa: 5 V nominal. Se dimensiona para 30 V por un error de cableado con el bus de 25,6 V.
+# IPC-2221B B2 (capa externa sin recubrimiento, <3050 m) para 16-30 V pide 0,1 mm. Se usa 0,2 mm por polvo,
+# humedad de riego y montaje sin barniz confirmado. Con barniz IPC-CC-830 el margen aumenta.
+
+(rule "separacion_general"
+  (constraint clearance (min 0.2mm)))
+
+(rule "pista_minima"
+  (constraint track_width (min 0.25mm)))
+
+(rule "via_minima"
+  (constraint via_diameter (min 0.6mm))
+  (constraint hole_size (min 0.3mm))
+  (constraint annular_width (min 0.15mm)))
+
+(rule "borde_placa"
+  (constraint edge_clearance (min 0.5mm)))
+
+(rule "taladro_a_taladro"
+  (constraint hole_to_hole (min 0.5mm)))
+
+# IPC-2221B 6.2, capa externa, 1 oz, elevación de 10 C: 0,5 A necesitan ~0,12 mm. Se usan 0,5 mm en la
+# alimentación de los cuatro encoders (~0,25 A) para limitar la caída y resistir corrientes de falla.
+(rule "alimentacion_5V"
+  (condition "A.Type == 'track' && (A.NetName == '/ENC_5V' || A.NetName == '/ENC_5V_ENTRADA')")
+  (constraint track_width (min 0.5mm)))
+
+# La masa vuelve por los planos GND de F.Cu y B.Cu, cosidos con vías cada ~5 mm. Las pistas GND solo unen
+# pads lógicos (<50 mA) bajo el módulo; 0,3 mm conducen >1 A según IPC-2221B 6.2.
+(rule "masa"
+  (condition "A.Type == 'track' && A.NetName == '/GND'")
+  (constraint track_width (min 0.3mm)))
+
+(rule "alimentacion_3V3"
+  (condition "A.Type == 'track' && A.NetName == '/V3V3'")
+  (constraint track_width (min 0.4mm)))
+
+# Salida aislada del optoacoplador hacia el vigilante externo (J10). Para 31-50 V, IPC-2221B B2 pide 0,6 mm.
+# Se reserva 1,0 mm frente a cualquier otra red como aislamiento funcional.
+(rule "aislamiento_J10"
+  (condition "(A.NetName == '/WD_C' || A.NetName == '/WD_E') && !(B.NetName == '/WD_C' || B.NetName == '/WD_E')")
+  (constraint clearance (min 1.0mm)))
+
+# Taladros M2,5 de fijación (H1-H4): sin cobre bajo la cabeza del tornillo (Ø 4,5 mm) ni bajo el separador.
+(rule "fijacion_sin_cobre"
+  (condition "A.Reference == 'H*'")
+  (constraint hole_clearance (min 1.5mm)))
